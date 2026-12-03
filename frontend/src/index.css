@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-crema text-marino font-sans antialiased; }
+
+input[type="checkbox"],
+input[type="radio"] { accent-color: #0E1C36; }
+
+@layer components {
+  .campo {
+    @apply w-full rounded-xl border border-oliva/40 bg-crema px-4 py-2.5 text-sm shadow-sm
+           placeholder:italic placeholder:text-oliva focus:border-marino focus:outline-none focus:ring-2 focus:ring-celeste;
+  }
+  .campo:disabled { @apply bg-oliva/10 text-oliva cursor-not-allowed; }
+  .campo-error { @apply border-red-600 focus:border-red-600 focus:ring-red-200; }
+  .etiqueta { @apply mb-1 block text-sm font-medium; }
+  .btn-oscuro { @apply rounded-xl bg-marino px-4 py-2 text-sm font-semibold text-crema hover:bg-marino/90 transition; }
+  .btn-claro  { @apply rounded-xl border border-oliva/50 bg-crema px-4 py-2 text-sm font-semibold hover:bg-oliva/10 transition; }
+  .btn-pestana { @apply inline-flex items-center justify-center gap-2 rounded-xl border border-oliva/40 bg-white px-4 py-2 text-sm font-semibold text-marino transition hover:bg-celeste/30; }
+  .btn-pestana-activa { @apply border-marino bg-marino text-white shadow-sm hover:bg-marino/90; }
+  .mensaje-exito { @apply rounded-xl border border-celeste bg-celeste/40 p-3 text-sm text-marino; }
+}
